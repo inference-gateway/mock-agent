@@ -254,7 +254,7 @@ spec:
       version: "1.27.3"
       vendor:
         deps:
-          - github.com/inference-gateway/sdk@v1.47.1
+          - github.com/inference-gateway/sdk@v1.51.0
           - go.opentelemetry.io/otel/sdk@v1.47.0
         devdeps: []
   hooks:
