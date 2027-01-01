@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/google/uuid v1.6.0
-	github.com/inference-gateway/adk v0.35.3
+	github.com/inference-gateway/adk v0.36.0
 	github.com/inference-gateway/sdk v1.51.0
 	github.com/sethvargo/go-envconfig v1.4.3
 	github.com/spf13/cobra v1.10.2
